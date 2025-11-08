@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:uts_splashscreen/screen/Splashscreen1.dart';
+import 'package:flutter/src/widgets/container.dart';
 
 class Splashscreen1 extends StatelessWidget {
   const Splashscreen1 ({super.key});
@@ -80,7 +80,7 @@ class Splashscreen1 extends StatelessWidget {
               (onPressed: () {
                 Navigator.push(
                   context,
-                  MaterialPageRoute(builder: (context) => Splashscreen2()),
+                  MaterialPageRoute(builder: (context) => Splashscreen1()),
                 );
                       
               },
