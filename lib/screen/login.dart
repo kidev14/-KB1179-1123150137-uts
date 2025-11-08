@@ -108,7 +108,7 @@ class Login extends StatelessWidget {
                   Padding(
                     padding: const EdgeInsets.symmetric(horizontal: 16),
                     child: Text('atau',
-                    style: TextStyle(color: Colors.grey[600])),
+                    style: TextStyle(color: Colors.grey[700])),
                     ),
                 ],
               )
