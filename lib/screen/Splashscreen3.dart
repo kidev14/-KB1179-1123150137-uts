@@ -26,7 +26,7 @@ class Splashscreen3 extends StatelessWidget {
             ),
             SizedBox(height: 40),
             Text(
-              "Welcome",
+              "Selamat datang",
               style: TextStyle(fontSize: 30.0, fontWeight: FontWeight.bold),
             ),
             SizedBox(height: 10),
