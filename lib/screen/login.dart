@@ -111,16 +111,13 @@ class Login extends StatelessWidget {
                     style: TextStyle(color: Colors.grey[700])),
                     ),
                     Expanded(child: Divider(color: Colors.grey[300]))
+                    
                 ],
               ),
               OutlinedButton.icon(
                 onPressed: () {},
-                style: OutlinedButton.styleFrom(
-                  foregroundColor: Colors.black,
-                  side: BorderSide(color: Colors.grey[300]!),
-                  padding: const EdgeInsets.symmetric(vertical: 16),
-                  shape: RoundedRectangleBorder(
-                    borderRadius: BorderRadiusGeometry.circular(12)
+                icon: Icon(Icons.g_mobiledata color: Colors.grey[800]),
+                label: Text
                      ),
                 ),
                 icon: const Icon(Icons.login),
