@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:latihan_week6/screen/login.dart';
+import 'package:uts_splashscreen/screen/login.dart';
 
 class Splashscreen3 extends StatelessWidget {
   const Splashscreen3({super.key});
