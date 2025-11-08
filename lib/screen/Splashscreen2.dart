@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:flutter/src/widgets/container.dart';
-import 'package:flutter/src/widgets/framework.dart';  
+import 'package:uts_splashscreen/screen/Splashscreen3.dart';
 
 class Splashscreen2 extends StatelessWidget {
   const Splashscreen2({super.key});
@@ -81,7 +80,7 @@ class Splashscreen2 extends StatelessWidget {
                   onPressed: () {
                     Navigator.push(
                       context,
-                      MaterialPageRoute(builder: (context) => Splashscreen2()),
+                      MaterialPageRoute(builder: (context) => Splashscreen3()),
                     );
                   },
                   style: ElevatedButton.styleFrom(
