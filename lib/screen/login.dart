@@ -102,6 +102,11 @@ class Login extends StatelessWidget {
                 ),
                 ),
               ),
+              Row(
+                children: [
+                  Expanded(child: Divider(color: Colors.grey[300]))
+                ],
+              )
             ],
         ),
       ),
