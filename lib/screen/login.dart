@@ -110,6 +110,7 @@ class Login extends StatelessWidget {
                     child: Text('atau',
                     style: TextStyle(color: Colors.grey[700])),
                     ),
+                    Expanded(child: Divider(color: Colors.grey[300]))
                 ],
               )
             ],
